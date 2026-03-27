@@ -19,6 +19,6 @@ def get_status(task_id: str):
     res = AsyncResult(task_id)
     return {
         "task_id": task_id,
-        "status": res.status,  # PENDING, STARTED, SUCCESS
+        "status": res.status, 
         "result": res.result if res.ready() else None,
     }

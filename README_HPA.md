@@ -13,6 +13,8 @@ docker login
 docker push <votre-pseudo>/ia-tp:latest
 ```
 
+Il faut modifier les fichiers `03_api.yaml`, `04_worker.yaml` et `05_front.yaml` si vous voulez utiliser vos images.
+
 ## 2. Configuration de l'Environnement
 
 1. **Activer Kubernetes** dans Docker Desktop (Settings > Kubernetes > Enable).
